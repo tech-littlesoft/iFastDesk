@@ -167,7 +167,7 @@ description: iFastDesk 小讯桌面站用户指南。从微软应用商店安装
   </tbody>
 </table>
 
-<h2 id="pro-tips">11. 进阶玩法 <span class="en">Pro Tips</span></h2>
+<h2 id="pro-tips">11. 进阶玩法 <span class="en">Advanced Tips</span></h2>
 
 <ul class="tips">
   <li>
@@ -190,12 +190,7 @@ description: iFastDesk 小讯桌面站用户指南。从微软应用商店安装
     <p class="zh">左屏浏览来源、右屏预览内容，边看边决定去留，比来回开窗口高效得多。</p>
     <p class="en">Browse on the left, preview on the right — triage files without juggling windows.</p>
   </li>
-  <li>
-    <b>离线激活 Pro</b>
-    <p class="zh">Pro 通过离线激活码开启，不连接任何服务器，隐私零外泄。激活步骤详见 <a href="{{ '/app/activate/' | relative_url }}">激活与订阅说明</a>。</p>
-    <p class="en">Pro unlocks via an offline activation code — no server contact, nothing leaves your machine. See <a href="{{ '/app/activate/' | relative_url }}">Activation</a> for the steps.</p>
-  </li>
 </ul>
 
-<p class="zh">想先看完整功能亮点，可回到 <a href="{{ '/app/' | relative_url }}">产品介绍</a>；准备解锁全部能力，请前往 <a href="{{ '/app/buy/' | relative_url }}">升级 Pro</a>。</p>
-<p class="en">For the full feature overview head back to the <a href="{{ '/app/' | relative_url }}">Product</a>, or continue to <a href="{{ '/app/buy/' | relative_url }}">Upgrade to Pro</a>.</p>
+<p class="zh">返回 <a href="{{ '/app/' | relative_url }}">产品介绍</a> 查看功能亮点。</p>
+<p class="en">See the <a href="{{ '/app/' | relative_url }}">product overview</a> for the feature highlights.</p>

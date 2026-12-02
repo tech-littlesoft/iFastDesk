@@ -68,7 +68,6 @@ permalink: /
     </ul>
     <div class="nav-feature-cta">
       <a class="btn-primary" href="{{ '/app/' | relative_url }}">产品介绍与下载</a>
-      <a class="btn-ghost" href="{{ '/app/buy/' | relative_url }}">升级 Pro</a>
     </div>
   </div>
   <div class="nav-feature-media">

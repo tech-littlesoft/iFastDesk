@@ -132,6 +132,5 @@ product: true
 
 <div class="product-actions">
   <a class="primary" href="{{ '/app/guide/' | relative_url }}">跟着实机演示开始 →</a>
-  <a href="{{ '/app/buy/' | relative_url }}">查看 Pro 权益</a>
 </div>
 </section>

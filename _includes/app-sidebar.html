@@ -13,6 +13,7 @@
         <span class="en">User Guide</span>
       </a>
     </li>
+    {% if page.url == '/app/buy/' or page.url == '/app/activate/' %}
     <li>
       <a href="{{ '/app/buy/' | relative_url }}" class="{% if page.url contains '/buy' %}active{% endif %}">
         <span class="zh">升级 Pro</span>
@@ -25,6 +26,7 @@
         <span class="en">Activation</span>
       </a>
     </li>
+    {% endif %}
     <li>
       <a href="{{ '/app/privacy/' | relative_url }}" class="{% if page.url contains '/privacy' %}active{% endif %}">
         <span class="zh">隐私说明</span>

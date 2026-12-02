@@ -42,9 +42,9 @@ toc: true
 
 ## 6. 数据存储与安全 <span class="en">Data Storage and Security</span>
 
-<p class="zh">应用设置、激活状态及可能生成的诊断日志仅保存在你的设备上，不会自动传给开发者或第三方。</p>
+<p class="zh">应用设置、本地验证状态及可能生成的诊断日志仅保存在你的设备上，不会自动传给开发者或第三方。</p>
 
-<p class="en">App settings, activation status, and any diagnostic logs are stored on your device. They are not automatically sent to the publisher or third parties.</p>
+<p class="en">App settings, local verification status, and any diagnostic logs are stored on your device. They are not automatically sent to the publisher or third parties.</p>
 
 ## 7. 第三方共享 <span class="en">Third-Party Sharing</span>
 
