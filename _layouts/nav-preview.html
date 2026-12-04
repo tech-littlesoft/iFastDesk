@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="{{ page.description | escape }}">
+  <title>{{ page.title | escape }}</title>
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/nav-preview.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+  <script src="{{ '/assets/js/nav-preview.js' | relative_url }}" defer></script>
+</head>
+<body class="portal portal--{{ page.variant | escape }}">
+  <header class="portal-header">
+    <div class="portal-width portal-header-row">
+      <a class="portal-logo" href="{{ '/' | relative_url }}">
+        {% include logo.html class="portal-mark" %}
+        <span><strong>iFastDesk</strong><small>小讯云端网址导航</small></span>
+      </a>
+      <nav aria-label="快捷入口" class="portal-header-links">
+        <a href="{{ '/' | relative_url }}">导航首页</a>
+        <a href="{{ page.other_path | relative_url }}">{{ page.other_label | escape }}</a>
+        <a class="portal-product-link" href="{{ '/app/' | relative_url }}">产品介绍</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="portal-width" id="main">
+    <section class="portal-search" aria-labelledby="search-heading">
+      <div class="portal-search-inner">
+        <h1 id="search-heading">搜索全网</h1>
+        <form class="portal-search-form" action="https://www.baidu.com/s" method="get" target="_blank" rel="noopener" role="search" aria-label="全网搜索">
+          <fieldset class="portal-engines">
+            <legend class="portal-sr-only">搜索引擎</legend>
+            <label><input type="radio" name="engine" value="baidu" checked><span>百度</span></label>
+            <label><input type="radio" name="engine" value="bing"><span>必应</span></label>
+            <label><input type="radio" name="engine" value="google"><span>谷歌</span></label>
+            <label><input type="radio" name="engine" value="sogou"><span>搜狗</span></label>
+            <label><input type="radio" name="engine" value="360"><span>360 搜索</span></label>
+          </fieldset>
+          <div class="portal-search-box">
+            <i class="portal-search-icon" aria-hidden="true"></i>
+            <input type="search" name="wd" aria-label="搜索关键词" placeholder="输入关键词" required>
+            <button type="submit">搜索</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="portal-quick" aria-labelledby="quick-heading">
+      <h2 id="quick-heading">快捷访问</h2>
+      <ul>
+        {% for item in site.data.nav_preview.quick %}
+        <li><a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">
+          <span class="portal-site-mark tone-{{ item.tone | escape }}" aria-hidden="true">{{ item.icon | escape }}</span>
+          <span>{{ item.name | escape }}</span>
+        </a></li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <div class="portal-content">
+      <nav class="portal-categories" aria-labelledby="categories-heading">
+        <h2 id="categories-heading">网站分类</h2>
+        <ul>
+          {% for category in site.data.nav_preview.categories %}
+          <li><a href="#cat-{{ category.id | escape }}">{{ category.title | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+
+      <section class="portal-directory" aria-label="网址目录">
+        {% for category in site.data.nav_preview.categories %}
+        <section class="portal-category" id="cat-{{ category.id | escape }}">
+          <h2>{{ category.title | escape }}</h2>
+          <ul>
+            {% for item in category.links %}
+            <li><a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.name | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </section>
+        {% endfor %}
+      </section>
+
+      <aside class="portal-aside" aria-label="热榜和桌面工具">
+        <section class="portal-hot">
+          <h2>热榜入口</h2>
+          <ul>
+            {% for item in site.data.nav_preview.hot %}
+            <li><a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.name | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </section>
+        <section class="portal-app">
+          <h2><a href="{{ '/app/' | relative_url }}">iFastDesk 小讯桌面站</a></h2>
+          <a class="portal-app-image" href="{{ '/app/' | relative_url }}">
+            <img src="{{ '/assets/media/nav/promo-nine-cards-zh-800.webp' | relative_url }}" alt="查看 iFastDesk 九宫格桌面工作台" width="800" height="600" loading="lazy" decoding="async">
+          </a>
+          <a class="portal-app-link" href="{{ '/app/' | relative_url }}">了解功能与下载</a>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="portal-width portal-footer">
+    <span>© {{ site.time | date: '%Y' }} iFastDesk 小讯云端</span>
+    <a href="{{ '/app/guide/' | relative_url }}">使用指南</a>
+    <a href="{{ '/app/privacy/' | relative_url }}">隐私说明</a>
+    <a href="mailto:{{ site.contact_email }}">联系我们</a>
+  </footer>
+</body>
+</html>

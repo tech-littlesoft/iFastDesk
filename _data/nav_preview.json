@@ -1,0 +1,252 @@
+{"quick": [
+  {"name": "百度", "icon": "百", "tone": "blue", "url": "https://www.baidu.com"},
+  {"name": "豆包", "icon": "豆", "tone": "green", "url": "https://www.doubao.com"},
+  {"name": "DeepSeek", "icon": "D", "tone": "violet", "url": "https://chat.deepseek.com"},
+  {"name": "哔哩哔哩", "icon": "B", "tone": "pink", "url": "https://www.bilibili.com"},
+  {"name": "抖音", "icon": "♪", "tone": "dark", "url": "https://www.douyin.com"},
+  {"name": "淘宝", "icon": "淘", "tone": "orange", "url": "https://www.taobao.com"},
+  {"name": "京东", "icon": "京", "tone": "red", "url": "https://www.jd.com"},
+  {"name": "微信网页版", "icon": "微", "tone": "green", "url": "https://wx.qq.com"},
+  {"name": "知乎", "icon": "知", "tone": "blue", "url": "https://www.zhihu.com"},
+  {"name": "QQ 邮箱", "icon": "邮", "tone": "gold", "url": "https://mail.qq.com"}
+],
+"hot": [
+  {"name": "微博热搜榜", "url": "https://s.weibo.com/top/summary"},
+  {"name": "知乎热榜", "url": "https://www.zhihu.com/hot"},
+  {"name": "百度实时热搜", "url": "https://top.baidu.com/board?tab=realtime"},
+  {"name": "今日头条", "url": "https://www.toutiao.com"},
+  {"name": "B 站热门", "url": "https://www.bilibili.com/v/popular/all"},
+  {"name": "抖音热点", "url": "https://www.douyin.com"},
+  {"name": "豆瓣榜单", "url": "https://www.douban.com"},
+  {"name": "36 氪热门", "url": "https://36kr.com"}
+],
+"categories": [
+  {
+    "id": "common", "title": "常用网站",
+    "links": [
+      {"name": "百度", "url": "https://www.baidu.com"},
+      {"name": "淘宝", "url": "https://www.taobao.com"},
+      {"name": "京东", "url": "https://www.jd.com"},
+      {"name": "微博", "url": "https://weibo.com"},
+      {"name": "知乎", "url": "https://www.zhihu.com"},
+      {"name": "哔哩哔哩", "url": "https://www.bilibili.com"},
+      {"name": "抖音", "url": "https://www.douyin.com"},
+      {"name": "网易云音乐", "url": "https://music.163.com"},
+      {"name": "腾讯视频", "url": "https://v.qq.com"},
+      {"name": "QQ 邮箱", "url": "https://mail.qq.com"},
+      {"name": "高德地图", "url": "https://www.amap.com"},
+      {"name": "12306", "url": "https://www.12306.cn"},
+      {"name": "携程", "url": "https://www.ctrip.com"},
+      {"name": "天猫", "url": "https://www.tmall.com"}
+    ]
+  },
+  {
+    "id": "work", "title": "AI 与办公",
+    "links": [
+      {"name": "豆包", "url": "https://www.doubao.com"},
+      {"name": "DeepSeek", "url": "https://chat.deepseek.com"},
+      {"name": "千问", "url": "https://www.qianwen.com"},
+      {"name": "腾讯元宝", "url": "https://yuanbao.tencent.com"},
+      {"name": "Kimi", "url": "https://www.kimi.com"},
+      {"name": "WPS", "url": "https://www.wps.cn"},
+      {"name": "飞书", "url": "https://www.feishu.cn"},
+      {"name": "钉钉", "url": "https://www.dingtalk.com"},
+      {"name": "腾讯文档", "url": "https://docs.qq.com"},
+      {"name": "石墨文档", "url": "https://shimo.im"},
+      {"name": "百度网盘", "url": "https://pan.baidu.com"},
+      {"name": "阿里云盘", "url": "https://www.alipan.com"},
+      {"name": "夸克网盘", "url": "https://pan.quark.cn"},
+      {"name": "金山文档", "url": "https://www.kdocs.cn"}
+    ]
+  },
+  {
+    "id": "news", "title": "新闻资讯",
+    "links": [
+      {"name": "今日头条", "url": "https://www.toutiao.com"},
+      {"name": "微博热搜", "url": "https://s.weibo.com/top/summary"},
+      {"name": "知乎热榜", "url": "https://www.zhihu.com/hot"},
+      {"name": "百度热搜", "url": "https://top.baidu.com/board?tab=realtime"},
+      {"name": "36 氪", "url": "https://36kr.com"},
+      {"name": "少数派", "url": "https://sspai.com"},
+      {"name": "澎湃新闻", "url": "https://www.thepaper.cn"},
+      {"name": "新华网", "url": "http://www.news.cn"},
+      {"name": "人民网", "url": "https://www.people.com.cn"},
+      {"name": "央视网", "url": "https://www.cctv.com"},
+      {"name": "凤凰网", "url": "https://www.ifeng.com"}
+    ]
+  },
+  {
+    "id": "video", "title": "影视娱乐",
+    "links": [
+      {"name": "腾讯视频", "url": "https://v.qq.com"},
+      {"name": "爱奇艺", "url": "https://www.iqiyi.com"},
+      {"name": "优酷", "url": "https://www.youku.com"},
+      {"name": "芒果 TV", "url": "https://www.mgtv.com"},
+      {"name": "搜狐视频", "url": "https://tv.sohu.com"},
+      {"name": "咪咕视频", "url": "https://www.miguvideo.com"},
+      {"name": "快手", "url": "https://www.kuaishou.com"},
+      {"name": "西瓜视频", "url": "https://www.ixigua.com"}
+    ]
+  },
+  {
+    "id": "social", "title": "社交",
+    "links": [
+      {"name": "微信网页版", "url": "https://wx.qq.com"},
+      {"name": "微博", "url": "https://weibo.com"},
+      {"name": "QQ", "url": "https://im.qq.com"},
+      {"name": "知乎", "url": "https://www.zhihu.com"},
+      {"name": "豆瓣", "url": "https://www.douban.com"},
+      {"name": "百度贴吧", "url": "https://tieba.baidu.com"},
+      {"name": "陌陌", "url": "https://www.momo.com"},
+      {"name": "小红书", "url": "https://www.xiaohongshu.com"},
+      {"name": "虎扑", "url": "https://www.hupu.com"}
+    ]
+  },
+  {
+    "id": "shop", "title": "购物",
+    "links": [
+      {"name": "淘宝", "url": "https://www.taobao.com"},
+      {"name": "天猫", "url": "https://www.tmall.com"},
+      {"name": "京东", "url": "https://www.jd.com"},
+      {"name": "拼多多", "url": "https://www.pinduoduo.com"},
+      {"name": "苏宁易购", "url": "https://www.suning.com"},
+      {"name": "唯品会", "url": "https://www.vip.com"},
+      {"name": "当当网", "url": "https://www.dangdang.com"},
+      {"name": "美团", "url": "https://www.meituan.com"},
+      {"name": "小米商城", "url": "https://www.mi.com"},
+      {"name": "1688", "url": "https://www.1688.com"},
+      {"name": "网易严选", "url": "https://you.163.com"}
+    ]
+  },
+  {
+    "id": "tool", "title": "实用工具",
+    "links": [
+      {"name": "百度翻译", "url": "https://fanyi.baidu.com"},
+      {"name": "谷歌翻译", "url": "https://translate.google.com"},
+      {"name": "天气", "url": "https://www.weather.com.cn"},
+      {"name": "快递查询", "url": "https://www.kuaidi100.com"},
+      {"name": "IP 查询", "url": "https://www.ip138.com"},
+      {"name": "高德地图", "url": "https://www.amap.com"},
+      {"name": "在线 PDF", "url": "https://smallpdf.com"},
+      {"name": "二维码", "url": "https://cli.im"}
+    ]
+  },
+  {
+    "id": "mail", "title": "邮箱",
+    "links": [
+      {"name": "网易邮箱", "url": "https://mail.163.com"},
+      {"name": "QQ 邮箱", "url": "https://mail.qq.com"},
+      {"name": "阿里邮箱", "url": "https://mail.aliyun.com"},
+      {"name": "Outlook", "url": "https://outlook.live.com"},
+      {"name": "Gmail", "url": "https://mail.google.com"},
+      {"name": "139 邮箱", "url": "https://www.139.com"}
+    ]
+  },
+  {
+    "id": "music", "title": "音乐电台",
+    "links": [
+      {"name": "网易云音乐", "url": "https://music.163.com"},
+      {"name": "QQ 音乐", "url": "https://y.qq.com"},
+      {"name": "酷狗音乐", "url": "https://www.kugou.com"},
+      {"name": "酷我音乐", "url": "https://www.kuwo.cn"},
+      {"name": "咪咕音乐", "url": "https://music.migu.cn"},
+      {"name": "喜马拉雅", "url": "https://www.ximalaya.com"},
+      {"name": "蜻蜓 FM", "url": "https://www.qingting.fm"},
+      {"name": "汽水音乐", "url": "https://music.douyin.com"},
+      {"name": "荔枝", "url": "https://www.lizhi.fm"}
+    ]
+  },
+  {
+    "id": "edu", "title": "学习教育",
+    "links": [
+      {"name": "中国大学 MOOC", "url": "https://www.icourse163.org"},
+      {"name": "网易公开课", "url": "https://open.163.com"},
+      {"name": "学堂在线", "url": "https://www.xuetangx.com"},
+      {"name": "B 站学习", "url": "https://www.bilibili.com/v/knowledge"},
+      {"name": "可汗学院", "url": "https://www.khanacademy.org"}
+    ]
+  },
+  {
+    "id": "dev", "title": "开发者",
+    "links": [
+      {"name": "GitHub", "url": "https://github.com"},
+      {"name": "Stack Overflow", "url": "https://stackoverflow.com"},
+      {"name": "掘金", "url": "https://juejin.cn"},
+      {"name": "CSDN", "url": "https://www.csdn.net"},
+      {"name": "GitLab", "url": "https://gitlab.com"}
+    ]
+  },
+  {
+    "id": "docs", "title": "编程文档",
+    "links": [
+      {"name": "MDN", "url": "https://developer.mozilla.org"},
+      {"name": "菜鸟教程", "url": "https://www.runoob.com"},
+      {"name": "W3School", "url": "https://www.w3school.com.cn"},
+      {"name": "微软 Learn", "url": "https://learn.microsoft.com/zh-cn/"},
+      {"name": "Python 文档", "url": "https://docs.python.org/zh-cn/3/"}
+    ]
+  },
+  {
+    "id": "reading", "title": "阅读与知识",
+    "links": [
+      {"name": "微信读书", "url": "https://weread.qq.com"},
+      {"name": "豆瓣读书", "url": "https://book.douban.com/"},
+      {"name": "国家图书馆", "url": "https://www.nlc.cn/"},
+      {"name": "百度百科", "url": "https://baike.baidu.com/"}
+    ]
+  },
+  {
+    "id": "life", "title": "生活服务",
+    "links": [
+      {"name": "大众点评", "url": "https://www.dianping.com"},
+      {"name": "饿了么", "url": "https://www.ele.me"},
+      {"name": "贝壳找房", "url": "https://www.ke.com"},
+      {"name": "安居客", "url": "https://www.anjuke.com"},
+      {"name": "国家政务服务平台", "url": "https://gjzwfw.www.gov.cn"},
+      {"name": "中国天气网", "url": "https://www.weather.com.cn"}
+    ]
+  },
+  {
+    "id": "travel", "title": "出行与旅行",
+    "links": [
+      {"name": "百度地图", "url": "https://map.baidu.com"},
+      {"name": "滴滴出行", "url": "https://www.didiglobal.com"},
+      {"name": "去哪儿", "url": "https://www.qunar.com"},
+      {"name": "同程旅行", "url": "https://www.ly.com"},
+      {"name": "飞猪", "url": "https://www.fliggy.com"},
+      {"name": "铁路 12306", "url": "https://www.12306.cn/"},
+      {"name": "携程", "url": "https://www.ctrip.com/"}
+    ]
+  },
+  {
+    "id": "jobs", "title": "招聘与求职",
+    "links": [
+      {"name": "BOSS 直聘", "url": "https://www.zhipin.com"},
+      {"name": "智联招聘", "url": "https://www.zhaopin.com"},
+      {"name": "前程无忧", "url": "https://www.51job.com"},
+      {"name": "猎聘", "url": "https://www.liepin.com/"},
+      {"name": "拉勾", "url": "https://www.lagou.com/"}
+    ]
+  },
+  {
+    "id": "fin", "title": "财经",
+    "links": [
+      {"name": "东方财富", "url": "https://www.eastmoney.com"},
+      {"name": "同花顺", "url": "https://www.10jqka.com.cn"},
+      {"name": "雪球", "url": "https://xueqiu.com"},
+      {"name": "和讯", "url": "https://www.hexun.com"},
+      {"name": "新浪财经", "url": "https://finance.sina.com.cn"}
+    ]
+  },
+  {
+    "id": "game", "title": "游戏",
+    "links": [
+      {"name": "Steam", "url": "https://store.steampowered.com"},
+      {"name": "4399", "url": "https://www.4399.com"},
+      {"name": "腾讯游戏", "url": "https://game.qq.com"},
+      {"name": "网易游戏", "url": "https://game.163.com"},
+      {"name": "7k7k", "url": "https://www.7k7k.com"},
+      {"name": "游民星空", "url": "https://www.gamersky.com"}
+    ]
+  }
+]}
