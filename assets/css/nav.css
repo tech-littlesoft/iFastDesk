@@ -57,7 +57,12 @@ body.nav-page .btn-primary { color:var(--nav-ink); }
 .nav-engines { display:flex; gap:18px; justify-content:center; max-width:680px; margin:12px auto 0; font-size:13px; color:var(--nav-muted); flex-wrap:wrap; }
 .nav-engines label { cursor:pointer; }
 .nav-engines input { margin-right:5px; vertical-align:middle; }
-.nav-hotwords { display:flex; flex-wrap:wrap; gap:8px 10px; justify-content:center; max-width:720px; margin:14px auto 0; font-size:13px; color:var(--nav-muted); }
+.nav-hotwords {
+  display:flex; gap:8px; justify-content:safe center; max-width:760px;
+  margin:14px auto 0; padding:3px; overflow-x:auto; white-space:nowrap;
+  font-size:13px; color:var(--nav-muted);
+}
+.nav-hotwords > * { flex:none; }
 .nav-hotwords span { align-self:center; }
 .nav-hotwords a { padding:3px 11px; border-radius:999px; background:var(--nav-card); border:1px solid var(--nav-line); transition:.15s; }
 .nav-hotwords a:hover { color:var(--nav-ink); border-color:var(--nav-ink); }
@@ -82,7 +87,8 @@ body.nav-page .btn-primary { color:var(--nav-ink); }
   padding:3px 11px; border-radius:999px; margin-bottom:10px;
 }
 .nav-feature h2 { margin:0 0 8px; font-size:26px; line-height:1.25; }
-.nav-feature h2 a { color:inherit; }
+.nav-feature h2 a { display:inline-flex; align-items:center; gap:8px; color:inherit; }
+.nav-feature-mark { flex:none; width:26px; height:26px; }
 .nav-feature h2 a:hover { text-decoration:underline; }
 .nav-feature p { margin:0 0 12px; color:var(--nav-muted); }
 .nav-feature ul { list-style:none; margin:0 0 16px; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:6px 14px; }
@@ -106,6 +112,17 @@ body.nav-page .btn-primary { color:var(--nav-ink); }
 .nav-links { display:flex; flex-wrap:wrap; gap:6px 15px; }
 .nav-links a { font-size:14px; color:var(--nav-ink); }
 .nav-links a:hover { color:var(--nav-ink); text-decoration:underline; }
+.nav-site-link { display:inline-flex; align-items:center; gap:5px; max-width:100%; }
+.nav-site-label { min-width:0; overflow-wrap:anywhere; }
+.nav-site-icon {
+  flex:0 0 16px; width:16px; height:16px;
+  background:url("../img/nav-icons.webp") no-repeat var(--nav-icon-x) var(--nav-icon-y) / 256px auto;
+}
+.nav-site-icon-fallback {
+  display:grid; place-items:center; border-radius:4px;
+  background:var(--nav-card-2); color:var(--nav-muted);
+  font-size:11px; font-weight:700;
+}
 
 .nav-side-stack { display:contents; }
 .nav-side-stack > .nav-card { grid-column:5; }
@@ -119,7 +136,7 @@ body.nav-page .btn-primary { color:var(--nav-ink); }
 }
 .nav-hotlist h3 { margin:0 0 12px; font-size:15px; font-weight:800; color:var(--nav-ink); border-left:3px solid var(--nav-green-line); padding-left:10px; }
 .nav-hotlist ol { margin:0; padding:0; list-style:none; counter-reset:hot; }
-.nav-hotlist li { counter-increment:hot; display:flex; gap:10px; align-items:baseline; padding:4px 0; border-bottom:1px solid var(--nav-line); font-size:14px; }
+.nav-hotlist li { counter-increment:hot; display:flex; gap:10px; align-items:center; padding:4px 0; border-bottom:1px solid var(--nav-line); font-size:14px; }
 .nav-hotlist li:last-child { border-bottom:none; }
 .nav-hotlist li::before {
   content:counter(hot); flex:0 0 20px; height:20px; border-radius:6px;
@@ -133,9 +150,9 @@ body.nav-page .btn-primary { color:var(--nav-ink); }
 .nav-hotlist .more:hover { color:var(--nav-ink); }
 
 /* 底部 */
-.nav-footer { max-width:1200px; margin:0 auto; padding:26px 20px 44px; border-top:1px solid var(--nav-line); color:var(--nav-muted); font-size:13px; }
-.nav-footer .nav-foot-links { display:flex; flex-wrap:wrap; gap:14px; margin-bottom:10px; }
-.nav-footer .nav-foot-links a { color:var(--nav-muted); }
+.nav-footer { max-width:1200px; margin:0 auto; padding:26px 20px 44px; border-top:1px solid var(--nav-line); color:var(--nav-muted); font-size:13px; text-align:center; }
+.nav-footer .nav-foot-links { display:flex; flex-wrap:wrap; justify-content:center; gap:6px 14px; margin-bottom:10px; }
+.nav-footer .nav-foot-links a { color:var(--nav-muted); white-space:nowrap; }
 .nav-footer .nav-foot-links a:hover { color:var(--nav-ink); }
 .nav-footer p { margin:4px 0; }
 .nav-footer .icp { color:var(--nav-muted); opacity:.8; }

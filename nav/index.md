@@ -56,7 +56,7 @@ permalink: /
 <section class="nav-feature">
   <div class="nav-feature-text">
     <span class="tag">桌面整理 · 办公效率工具</span>
-    <h2><a href="{{ '/app/' | relative_url }}">{{ site.title | escape }}</a></h2>
+    <h2><a href="{{ '/app/' | relative_url }}">{% include logo.html class="nav-feature-mark" %}{{ site.title | escape }}</a></h2>
     <p>常驻你屏幕边缘的悬浮工作台——鼠标移到角落即呼出，把文件管理、快捷访问、时光收纳收进一组悬浮卡片，让你的真实桌面永远干净、永远高效。</p>
     <ul>
       <li>悬浮呼出，零点击常驻</li>
@@ -84,214 +84,214 @@ permalink: /
     <section class="nav-card" id="cat-common">
       <h3>常用网站</h3>
       <div class="nav-links">
-        <a href="https://www.baidu.com" target="_blank" rel="noopener">百度</a>
-        <a href="https://www.taobao.com" target="_blank" rel="noopener">淘宝</a>
-        <a href="https://www.jd.com" target="_blank" rel="noopener">京东</a>
-        <a href="https://weibo.com" target="_blank" rel="noopener">微博</a>
-        <a href="https://www.zhihu.com" target="_blank" rel="noopener">知乎</a>
-        <a href="https://www.bilibili.com" target="_blank" rel="noopener">哔哩哔哩</a>
-        <a href="https://www.douyin.com" target="_blank" rel="noopener">抖音</a>
-        <a href="https://music.163.com" target="_blank" rel="noopener">网易云音乐</a>
-        <a href="https://v.qq.com" target="_blank" rel="noopener">腾讯视频</a>
-        <a href="https://mail.qq.com" target="_blank" rel="noopener">QQ 邮箱</a>
-        <a href="https://www.amap.com" target="_blank" rel="noopener">高德地图</a>
-        <a href="https://www.12306.cn" target="_blank" rel="noopener">12306</a>
-        <a href="https://www.ctrip.com" target="_blank" rel="noopener">携程</a>
-        <a href="https://www.tmall.com" target="_blank" rel="noopener">天猫</a>
+        {% include nav-site-link.html url="https://www.baidu.com" label="百度" %}
+        {% include nav-site-link.html url="https://www.taobao.com" label="淘宝" %}
+        {% include nav-site-link.html url="https://www.jd.com" label="京东" %}
+        {% include nav-site-link.html url="https://weibo.com" label="微博" %}
+        {% include nav-site-link.html url="https://www.zhihu.com" label="知乎" %}
+        {% include nav-site-link.html url="https://www.bilibili.com" label="哔哩哔哩" %}
+        {% include nav-site-link.html url="https://www.douyin.com" label="抖音" %}
+        {% include nav-site-link.html url="https://music.163.com" label="网易云音乐" %}
+        {% include nav-site-link.html url="https://v.qq.com" label="腾讯视频" %}
+        {% include nav-site-link.html url="https://mail.qq.com" label="QQ 邮箱" %}
+        {% include nav-site-link.html url="https://www.amap.com" label="高德地图" %}
+        {% include nav-site-link.html url="https://www.12306.cn" label="12306" %}
+        {% include nav-site-link.html url="https://www.ctrip.com" label="携程" %}
+        {% include nav-site-link.html url="https://www.tmall.com" label="天猫" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-video">
       <h3>影视娱乐</h3>
       <div class="nav-links">
-        <a href="https://v.qq.com" target="_blank" rel="noopener">腾讯视频</a>
-        <a href="https://www.iqiyi.com" target="_blank" rel="noopener">爱奇艺</a>
-        <a href="https://www.youku.com" target="_blank" rel="noopener">优酷</a>
-        <a href="https://www.mgtv.com" target="_blank" rel="noopener">芒果 TV</a>
-        <a href="https://tv.sohu.com" target="_blank" rel="noopener">搜狐视频</a>
-        <a href="https://www.miguvideo.com" target="_blank" rel="noopener">咪咕视频</a>
-        <a href="https://www.kuaishou.com" target="_blank" rel="noopener">快手</a>
-        <a href="https://www.ixigua.com" target="_blank" rel="noopener">西瓜视频</a>
+        {% include nav-site-link.html url="https://v.qq.com" label="腾讯视频" %}
+        {% include nav-site-link.html url="https://www.iqiyi.com" label="爱奇艺" %}
+        {% include nav-site-link.html url="https://www.youku.com" label="优酷" %}
+        {% include nav-site-link.html url="https://www.mgtv.com" label="芒果 TV" %}
+        {% include nav-site-link.html url="https://tv.sohu.com" label="搜狐视频" %}
+        {% include nav-site-link.html url="https://www.miguvideo.com" label="咪咕视频" %}
+        {% include nav-site-link.html url="https://www.kuaishou.com" label="快手" %}
+        {% include nav-site-link.html url="https://www.ixigua.com" label="西瓜视频" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-news">
       <h3>新闻资讯</h3>
       <div class="nav-links">
-        <a href="https://www.toutiao.com" target="_blank" rel="noopener">今日头条</a>
-        <a href="https://s.weibo.com/top/summary" target="_blank" rel="noopener">微博热搜</a>
-        <a href="https://www.zhihu.com/hot" target="_blank" rel="noopener">知乎热榜</a>
-        <a href="https://top.baidu.com/board?tab=realtime" target="_blank" rel="noopener">百度热搜</a>
-        <a href="https://36kr.com" target="_blank" rel="noopener">36 氪</a>
-        <a href="https://sspai.com" target="_blank" rel="noopener">少数派</a>
-        <a href="https://www.thepaper.cn" target="_blank" rel="noopener">澎湃新闻</a>
-        <a href="http://www.news.cn" target="_blank" rel="noopener">新华网</a>
-        <a href="https://www.people.com.cn" target="_blank" rel="noopener">人民网</a>
-        <a href="https://www.cctv.com" target="_blank" rel="noopener">央视网</a>
-        <a href="https://www.ifeng.com" target="_blank" rel="noopener">凤凰网</a>
+        {% include nav-site-link.html url="https://www.toutiao.com" label="今日头条" %}
+        {% include nav-site-link.html url="https://s.weibo.com/top/summary" label="微博热搜" %}
+        {% include nav-site-link.html url="https://www.zhihu.com/hot" label="知乎热榜" %}
+        {% include nav-site-link.html url="https://top.baidu.com/board?tab=realtime" label="百度热搜" %}
+        {% include nav-site-link.html url="https://36kr.com" label="36 氪" %}
+        {% include nav-site-link.html url="https://sspai.com" label="少数派" %}
+        {% include nav-site-link.html url="https://www.thepaper.cn" label="澎湃新闻" %}
+        {% include nav-site-link.html url="http://www.news.cn" label="新华网" %}
+        {% include nav-site-link.html url="https://www.people.com.cn" label="人民网" %}
+        {% include nav-site-link.html url="https://www.cctv.com" label="央视网" %}
+        {% include nav-site-link.html url="https://www.ifeng.com" label="凤凰网" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-shop">
       <h3>购物</h3>
       <div class="nav-links">
-        <a href="https://www.taobao.com" target="_blank" rel="noopener">淘宝</a>
-        <a href="https://www.tmall.com" target="_blank" rel="noopener">天猫</a>
-        <a href="https://www.jd.com" target="_blank" rel="noopener">京东</a>
-        <a href="https://www.pinduoduo.com" target="_blank" rel="noopener">拼多多</a>
-        <a href="https://www.suning.com" target="_blank" rel="noopener">苏宁易购</a>
-        <a href="https://www.vip.com" target="_blank" rel="noopener">唯品会</a>
-        <a href="https://www.dangdang.com" target="_blank" rel="noopener">当当网</a>
-        <a href="https://www.meituan.com" target="_blank" rel="noopener">美团</a>
-        <a href="https://www.mi.com" target="_blank" rel="noopener">小米商城</a>
-        <a href="https://www.1688.com" target="_blank" rel="noopener">1688</a>
-        <a href="https://you.163.com" target="_blank" rel="noopener">网易严选</a>
+        {% include nav-site-link.html url="https://www.taobao.com" label="淘宝" %}
+        {% include nav-site-link.html url="https://www.tmall.com" label="天猫" %}
+        {% include nav-site-link.html url="https://www.jd.com" label="京东" %}
+        {% include nav-site-link.html url="https://www.pinduoduo.com" label="拼多多" %}
+        {% include nav-site-link.html url="https://www.suning.com" label="苏宁易购" %}
+        {% include nav-site-link.html url="https://www.vip.com" label="唯品会" %}
+        {% include nav-site-link.html url="https://www.dangdang.com" label="当当网" %}
+        {% include nav-site-link.html url="https://www.meituan.com" label="美团" %}
+        {% include nav-site-link.html url="https://www.mi.com" label="小米商城" %}
+        {% include nav-site-link.html url="https://www.1688.com" label="1688" %}
+        {% include nav-site-link.html url="https://you.163.com" label="网易严选" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-social">
       <h3>社交</h3>
       <div class="nav-links">
-        <a href="https://wx.qq.com" target="_blank" rel="noopener">微信网页版</a>
-        <a href="https://weibo.com" target="_blank" rel="noopener">微博</a>
-        <a href="https://im.qq.com" target="_blank" rel="noopener">QQ</a>
-        <a href="https://www.zhihu.com" target="_blank" rel="noopener">知乎</a>
-        <a href="https://www.douban.com" target="_blank" rel="noopener">豆瓣</a>
-        <a href="https://tieba.baidu.com" target="_blank" rel="noopener">百度贴吧</a>
-        <a href="https://www.momo.com" target="_blank" rel="noopener">陌陌</a>
-        <a href="https://www.xiaohongshu.com" target="_blank" rel="noopener">小红书</a>
-        <a href="https://www.hupu.com" target="_blank" rel="noopener">虎扑</a>
+        {% include nav-site-link.html url="https://wx.qq.com" label="微信网页版" %}
+        {% include nav-site-link.html url="https://weibo.com" label="微博" %}
+        {% include nav-site-link.html url="https://im.qq.com" label="QQ" %}
+        {% include nav-site-link.html url="https://www.zhihu.com" label="知乎" %}
+        {% include nav-site-link.html url="https://www.douban.com" label="豆瓣" %}
+        {% include nav-site-link.html url="https://tieba.baidu.com" label="百度贴吧" %}
+        {% include nav-site-link.html url="https://www.immomo.com" label="陌陌" %}
+        {% include nav-site-link.html url="https://www.xiaohongshu.com" label="小红书" %}
+        {% include nav-site-link.html url="https://www.hupu.com" label="虎扑" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-music">
       <h3>音乐电台</h3>
       <div class="nav-links">
-        <a href="https://music.163.com" target="_blank" rel="noopener">网易云音乐</a>
-        <a href="https://y.qq.com" target="_blank" rel="noopener">QQ 音乐</a>
-        <a href="https://www.kugou.com" target="_blank" rel="noopener">酷狗音乐</a>
-        <a href="https://www.kuwo.cn" target="_blank" rel="noopener">酷我音乐</a>
-        <a href="https://music.migu.cn" target="_blank" rel="noopener">咪咕音乐</a>
-        <a href="https://www.ximalaya.com" target="_blank" rel="noopener">喜马拉雅</a>
-        <a href="https://www.qingting.fm" target="_blank" rel="noopener">蜻蜓 FM</a>
-        <a href="https://music.douyin.com" target="_blank" rel="noopener">汽水音乐</a>
-        <a href="https://www.lizhi.fm" target="_blank" rel="noopener">荔枝</a>
+        {% include nav-site-link.html url="https://music.163.com" label="网易云音乐" %}
+        {% include nav-site-link.html url="https://y.qq.com" label="QQ 音乐" %}
+        {% include nav-site-link.html url="https://www.kugou.com" label="酷狗音乐" %}
+        {% include nav-site-link.html url="https://www.kuwo.cn" label="酷我音乐" %}
+        {% include nav-site-link.html url="https://music.migu.cn" label="咪咕音乐" %}
+        {% include nav-site-link.html url="https://www.ximalaya.com" label="喜马拉雅" %}
+        {% include nav-site-link.html url="https://www.qingting.fm" label="蜻蜓 FM" %}
+        {% include nav-site-link.html url="https://music.douyin.com" label="汽水音乐" %}
+        {% include nav-site-link.html url="https://www.lizhi.fm" label="荔枝" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-tool">
       <h3>实用工具</h3>
       <div class="nav-links">
-        <a href="https://fanyi.baidu.com" target="_blank" rel="noopener">百度翻译</a>
-        <a href="https://translate.google.com" target="_blank" rel="noopener">谷歌翻译</a>
-        <a href="https://www.weather.com.cn" target="_blank" rel="noopener">天气</a>
-        <a href="https://www.kuaidi100.com" target="_blank" rel="noopener">快递查询</a>
-        <a href="https://www.ip138.com" target="_blank" rel="noopener">IP 查询</a>
-        <a href="https://www.amap.com" target="_blank" rel="noopener">高德地图</a>
-        <a href="https://smallpdf.com" target="_blank" rel="noopener">在线 PDF</a>
-        <a href="https://cli.im" target="_blank" rel="noopener">二维码</a>
+        {% include nav-site-link.html url="https://fanyi.baidu.com" label="百度翻译" %}
+        {% include nav-site-link.html url="https://translate.google.com" label="谷歌翻译" %}
+        {% include nav-site-link.html url="https://www.weather.com.cn" label="天气" %}
+        {% include nav-site-link.html url="https://www.kuaidi100.com" label="快递查询" %}
+        {% include nav-site-link.html url="https://www.ip138.com" label="IP 查询" %}
+        {% include nav-site-link.html url="https://www.amap.com" label="高德地图" %}
+        {% include nav-site-link.html url="https://smallpdf.com" label="在线 PDF" %}
+        {% include nav-site-link.html url="https://cli.im" label="二维码" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-mail">
       <h3>邮箱</h3>
       <div class="nav-links">
-        <a href="https://mail.163.com" target="_blank" rel="noopener">网易邮箱</a>
-        <a href="https://mail.qq.com" target="_blank" rel="noopener">QQ 邮箱</a>
-        <a href="https://mail.aliyun.com" target="_blank" rel="noopener">阿里邮箱</a>
-        <a href="https://outlook.live.com" target="_blank" rel="noopener">Outlook</a>
-        <a href="https://mail.google.com" target="_blank" rel="noopener">Gmail</a>
-        <a href="https://www.139.com" target="_blank" rel="noopener">139 邮箱</a>
+        {% include nav-site-link.html url="https://mail.163.com" label="网易邮箱" %}
+        {% include nav-site-link.html url="https://mail.qq.com" label="QQ 邮箱" %}
+        {% include nav-site-link.html url="https://mail.aliyun.com" label="阿里邮箱" %}
+        {% include nav-site-link.html url="https://outlook.live.com" label="Outlook" %}
+        {% include nav-site-link.html url="https://mail.google.com" label="Gmail" %}
+        {% include nav-site-link.html url="https://www.139.com" label="139 邮箱" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-dev">
       <h3>开发者</h3>
       <div class="nav-links">
-        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://stackoverflow.com" target="_blank" rel="noopener">Stack Overflow</a>
-        <a href="https://juejin.cn" target="_blank" rel="noopener">掘金</a>
-        <a href="https://www.csdn.net" target="_blank" rel="noopener">CSDN</a>
-        <a href="https://gitlab.com" target="_blank" rel="noopener">GitLab</a>
+        {% include nav-site-link.html url="https://github.com" label="GitHub" %}
+        {% include nav-site-link.html url="https://stackoverflow.com" label="Stack Overflow" %}
+        {% include nav-site-link.html url="https://juejin.cn" label="掘金" %}
+        {% include nav-site-link.html url="https://www.csdn.net" label="CSDN" %}
+        {% include nav-site-link.html url="https://gitlab.com" label="GitLab" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-docs">
       <h3>编程文档</h3>
       <div class="nav-links">
-        <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN</a>
-        <a href="https://www.runoob.com" target="_blank" rel="noopener">菜鸟教程</a>
-        <a href="https://www.w3school.com.cn" target="_blank" rel="noopener">W3School</a>
-        <a href="https://learn.microsoft.com/zh-cn/" target="_blank" rel="noopener">微软 Learn</a>
-        <a href="https://docs.python.org/zh-cn/3/" target="_blank" rel="noopener">Python 文档</a>
+        {% include nav-site-link.html url="https://developer.mozilla.org" label="MDN" %}
+        {% include nav-site-link.html url="https://www.runoob.com" label="菜鸟教程" %}
+        {% include nav-site-link.html url="https://www.w3school.com.cn" label="W3School" %}
+        {% include nav-site-link.html url="https://learn.microsoft.com/zh-cn/" label="微软 Learn" %}
+        {% include nav-site-link.html url="https://docs.python.org/zh-cn/3/" label="Python 文档" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-edu">
       <h3>学习教育</h3>
       <div class="nav-links">
-        <a href="https://www.icourse163.org" target="_blank" rel="noopener">中国大学 MOOC</a>
-        <a href="https://open.163.com" target="_blank" rel="noopener">网易公开课</a>
-        <a href="https://www.xuetangx.com" target="_blank" rel="noopener">学堂在线</a>
-        <a href="https://www.bilibili.com/v/knowledge" target="_blank" rel="noopener">B 站学习</a>
-        <a href="https://www.khanacademy.org" target="_blank" rel="noopener">可汗学院</a>
+        {% include nav-site-link.html url="https://www.icourse163.org" label="中国大学 MOOC" %}
+        {% include nav-site-link.html url="https://open.163.com" label="网易公开课" %}
+        {% include nav-site-link.html url="https://www.xuetangx.com" label="学堂在线" %}
+        {% include nav-site-link.html url="https://www.bilibili.com/v/knowledge" label="B 站学习" %}
+        {% include nav-site-link.html url="https://www.khanacademy.org" label="可汗学院" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-reading">
       <h3>阅读与知识</h3>
       <div class="nav-links">
-        <a href="https://weread.qq.com" target="_blank" rel="noopener">微信读书</a>
-        <a href="https://book.douban.com/" target="_blank" rel="noopener">豆瓣读书</a>
-        <a href="https://www.nlc.cn/" target="_blank" rel="noopener">国家图书馆</a>
-        <a href="https://baike.baidu.com/" target="_blank" rel="noopener">百度百科</a>
+        {% include nav-site-link.html url="https://weread.qq.com" label="微信读书" %}
+        {% include nav-site-link.html url="https://book.douban.com/" label="豆瓣读书" %}
+        {% include nav-site-link.html url="https://www.nlc.cn/" label="国家图书馆" %}
+        {% include nav-site-link.html url="https://baike.baidu.com/" label="百度百科" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-fin">
       <h3>财经</h3>
       <div class="nav-links">
-        <a href="https://www.eastmoney.com" target="_blank" rel="noopener">东方财富</a>
-        <a href="https://www.10jqka.com.cn" target="_blank" rel="noopener">同花顺</a>
-        <a href="https://xueqiu.com" target="_blank" rel="noopener">雪球</a>
-        <a href="https://www.hexun.com" target="_blank" rel="noopener">和讯</a>
-        <a href="https://finance.sina.com.cn" target="_blank" rel="noopener">新浪财经</a>
+        {% include nav-site-link.html url="https://www.eastmoney.com" label="东方财富" %}
+        {% include nav-site-link.html url="https://www.10jqka.com.cn" label="同花顺" %}
+        {% include nav-site-link.html url="https://xueqiu.com" label="雪球" %}
+        {% include nav-site-link.html url="https://www.hexun.com" label="和讯" %}
+        {% include nav-site-link.html url="https://finance.sina.com.cn" label="新浪财经" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-game">
       <h3>游戏</h3>
       <div class="nav-links">
-        <a href="https://store.steampowered.com" target="_blank" rel="noopener">Steam</a>
-        <a href="https://www.4399.com" target="_blank" rel="noopener">4399</a>
-        <a href="https://game.qq.com" target="_blank" rel="noopener">腾讯游戏</a>
-        <a href="https://game.163.com" target="_blank" rel="noopener">网易游戏</a>
-        <a href="https://www.7k7k.com" target="_blank" rel="noopener">7k7k</a>
-        <a href="https://www.gamersky.com" target="_blank" rel="noopener">游民星空</a>
+        {% include nav-site-link.html url="https://store.steampowered.com" label="Steam" %}
+        {% include nav-site-link.html url="https://www.4399.com" label="4399" %}
+        {% include nav-site-link.html url="https://game.qq.com" label="腾讯游戏" %}
+        {% include nav-site-link.html url="https://game.163.com" label="网易游戏" %}
+        {% include nav-site-link.html url="https://www.7k7k.com" label="7k7k" %}
+        {% include nav-site-link.html url="https://www.gamersky.com" label="游民星空" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-travel">
       <h3>出行与旅行</h3>
       <div class="nav-links">
-        <a href="https://map.baidu.com" target="_blank" rel="noopener">百度地图</a>
-        <a href="https://www.didiglobal.com" target="_blank" rel="noopener">滴滴出行</a>
-        <a href="https://www.qunar.com" target="_blank" rel="noopener">去哪儿</a>
-        <a href="https://www.ly.com" target="_blank" rel="noopener">同程旅行</a>
-        <a href="https://www.fliggy.com" target="_blank" rel="noopener">飞猪</a>
-        <a href="https://www.12306.cn/" target="_blank" rel="noopener">铁路 12306</a>
-        <a href="https://www.ctrip.com/" target="_blank" rel="noopener">携程</a>
+        {% include nav-site-link.html url="https://map.baidu.com" label="百度地图" %}
+        {% include nav-site-link.html url="https://www.didiglobal.com" label="滴滴出行" %}
+        {% include nav-site-link.html url="https://www.qunar.com" label="去哪儿" %}
+        {% include nav-site-link.html url="https://www.ly.com" label="同程旅行" %}
+        {% include nav-site-link.html url="https://www.fliggy.com" label="飞猪" %}
+        {% include nav-site-link.html url="https://www.12306.cn/" label="铁路 12306" %}
+        {% include nav-site-link.html url="https://www.ctrip.com/" label="携程" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-jobs">
       <h3>招聘与求职</h3>
       <div class="nav-links">
-        <a href="https://www.zhipin.com" target="_blank" rel="noopener">BOSS 直聘</a>
-        <a href="https://www.zhaopin.com" target="_blank" rel="noopener">智联招聘</a>
-        <a href="https://www.51job.com" target="_blank" rel="noopener">前程无忧</a>
-        <a href="https://www.liepin.com/" target="_blank" rel="noopener">猎聘</a>
-        <a href="https://www.lagou.com/" target="_blank" rel="noopener">拉勾</a>
+        {% include nav-site-link.html url="https://www.zhipin.com" label="BOSS 直聘" %}
+        {% include nav-site-link.html url="https://www.zhaopin.com" label="智联招聘" %}
+        {% include nav-site-link.html url="https://www.51job.com" label="前程无忧" %}
+        {% include nav-site-link.html url="https://www.liepin.com/" label="猎聘" %}
+        {% include nav-site-link.html url="https://www.lagou.com/" label="拉勾" %}
       </div>
     </section>
 
@@ -300,14 +300,14 @@ permalink: /
   <aside class="nav-hotlist" aria-labelledby="nav-hot-title">
     <h3 id="nav-hot-title">今日热榜</h3>
     <ol>
-      <li><a href="https://s.weibo.com/top/summary" target="_blank" rel="noopener">微博热搜榜</a></li>
-      <li><a href="https://www.zhihu.com/hot" target="_blank" rel="noopener">知乎热榜</a></li>
-      <li><a href="https://top.baidu.com/board?tab=realtime" target="_blank" rel="noopener">百度实时热搜</a></li>
-      <li><a href="https://www.toutiao.com" target="_blank" rel="noopener">今日头条</a></li>
-      <li><a href="https://www.bilibili.com/v/popular/all" target="_blank" rel="noopener">B 站热门</a></li>
-      <li><a href="https://www.douyin.com" target="_blank" rel="noopener">抖音热点</a></li>
-      <li><a href="https://www.douban.com" target="_blank" rel="noopener">豆瓣榜单</a></li>
-      <li><a href="https://36kr.com" target="_blank" rel="noopener">36 氪热门</a></li>
+      <li>{% include nav-site-link.html url="https://s.weibo.com/top/summary" label="微博热搜榜" %}</li>
+      <li>{% include nav-site-link.html url="https://www.zhihu.com/hot" label="知乎热榜" %}</li>
+      <li>{% include nav-site-link.html url="https://top.baidu.com/board?tab=realtime" label="百度实时热搜" %}</li>
+      <li>{% include nav-site-link.html url="https://www.toutiao.com" label="今日头条" %}</li>
+      <li>{% include nav-site-link.html url="https://www.bilibili.com/v/popular/all" label="B 站热门" %}</li>
+      <li>{% include nav-site-link.html url="https://www.douyin.com" label="抖音热点" %}</li>
+      <li>{% include nav-site-link.html url="https://www.douban.com" label="豆瓣榜单" %}</li>
+      <li>{% include nav-site-link.html url="https://36kr.com" label="36 氪热门" %}</li>
     </ol>
     <a class="more" href="https://www.baidu.com/s?wd=热榜" target="_blank" rel="noopener">查看更多热榜 ›</a>
   </aside>
@@ -316,32 +316,32 @@ permalink: /
     <section class="nav-card" id="cat-work">
       <h3>AI 与办公</h3>
       <div class="nav-links">
-        <a href="https://www.doubao.com" target="_blank" rel="noopener">豆包</a>
-        <a href="https://chat.deepseek.com" target="_blank" rel="noopener">DeepSeek</a>
-        <a href="https://www.qianwen.com" target="_blank" rel="noopener">千问</a>
-        <a href="https://yuanbao.tencent.com" target="_blank" rel="noopener">腾讯元宝</a>
-        <a href="https://www.kimi.com" target="_blank" rel="noopener">Kimi</a>
-        <a href="https://www.wps.cn" target="_blank" rel="noopener">WPS</a>
-        <a href="https://www.feishu.cn" target="_blank" rel="noopener">飞书</a>
-        <a href="https://www.dingtalk.com" target="_blank" rel="noopener">钉钉</a>
-        <a href="https://docs.qq.com" target="_blank" rel="noopener">腾讯文档</a>
-        <a href="https://shimo.im" target="_blank" rel="noopener">石墨文档</a>
-        <a href="https://pan.baidu.com" target="_blank" rel="noopener">百度网盘</a>
-        <a href="https://www.alipan.com" target="_blank" rel="noopener">阿里云盘</a>
-        <a href="https://pan.quark.cn" target="_blank" rel="noopener">夸克网盘</a>
-        <a href="https://www.kdocs.cn" target="_blank" rel="noopener">金山文档</a>
+        {% include nav-site-link.html url="https://www.doubao.com" label="豆包" %}
+        {% include nav-site-link.html url="https://chat.deepseek.com" label="DeepSeek" %}
+        {% include nav-site-link.html url="https://www.qianwen.com" label="千问" %}
+        {% include nav-site-link.html url="https://yuanbao.tencent.com" label="腾讯元宝" %}
+        {% include nav-site-link.html url="https://www.kimi.com" label="Kimi" %}
+        {% include nav-site-link.html url="https://www.wps.cn" label="WPS" %}
+        {% include nav-site-link.html url="https://www.feishu.cn" label="飞书" %}
+        {% include nav-site-link.html url="https://www.dingtalk.com" label="钉钉" %}
+        {% include nav-site-link.html url="https://docs.qq.com" label="腾讯文档" %}
+        {% include nav-site-link.html url="https://shimo.im" label="石墨文档" %}
+        {% include nav-site-link.html url="https://pan.baidu.com" label="百度网盘" %}
+        {% include nav-site-link.html url="https://www.alipan.com" label="阿里云盘" %}
+        {% include nav-site-link.html url="https://pan.quark.cn" label="夸克网盘" %}
+        {% include nav-site-link.html url="https://www.kdocs.cn" label="金山文档" %}
       </div>
     </section>
 
     <section class="nav-card" id="cat-life">
       <h3>生活服务</h3>
       <div class="nav-links">
-        <a href="https://www.dianping.com" target="_blank" rel="noopener">大众点评</a>
-        <a href="https://www.ele.me" target="_blank" rel="noopener">饿了么</a>
-        <a href="https://www.ke.com" target="_blank" rel="noopener">贝壳找房</a>
-        <a href="https://www.anjuke.com" target="_blank" rel="noopener">安居客</a>
-        <a href="https://gjzwfw.www.gov.cn" target="_blank" rel="noopener">国家政务服务平台</a>
-        <a href="https://www.weather.com.cn" target="_blank" rel="noopener">中国天气网</a>
+        {% include nav-site-link.html url="https://www.dianping.com" label="大众点评" %}
+        {% include nav-site-link.html url="https://www.ele.me" label="饿了么" %}
+        {% include nav-site-link.html url="https://www.ke.com" label="贝壳找房" %}
+        {% include nav-site-link.html url="https://www.anjuke.com" label="安居客" %}
+        {% include nav-site-link.html url="https://gjzwfw.www.gov.cn" label="国家政务服务平台" %}
+        {% include nav-site-link.html url="https://www.weather.com.cn" label="中国天气网" %}
       </div>
     </section>
   </div>

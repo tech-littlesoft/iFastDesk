@@ -1,0 +1,10 @@
+{%- assign host = include.url | split: '/' | slice: 2 | first -%}
+{%- assign icon = site.data.nav_icons[host] -%}
+<a class="nav-site-link" href="{{ include.url | escape }}" target="_blank" rel="noopener">
+  {%- if icon -%}
+    <span class="nav-site-icon" aria-hidden="true" style="--nav-icon-x:{{ icon | modulo: 16 | times: -16 }}px;--nav-icon-y:{{ icon | divided_by: 16 | floor | times: -16 }}px"></span>
+  {%- else -%}
+    <span class="nav-site-icon nav-site-icon-fallback" aria-hidden="true">{{ include.label | slice: 0 | escape }}</span>
+  {%- endif -%}
+  <span class="nav-site-label">{{ include.label | escape }}</span>
+</a>
