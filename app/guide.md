@@ -12,6 +12,11 @@ description: iFastDesk 小讯桌面站用户指南。从微软应用商店安装
 
 <p class="en lead">Everything from install and summon to rearranging, split view and time-based filing — a complete walkthrough.</p>
 
+<ul>
+  <li><a href="{{ '/app/desktop-organizer/' | relative_url }}">Win11 桌面图标太乱怎么整理</a></li>
+  <li><a href="{{ '/app/project-folders/' | relative_url }}">常用项目文件夹怎么快速打开</a></li>
+</ul>
+
 <h2 id="first-launch">1. 安装与首次启动 <span class="en">Install &amp; First Launch</span></h2>
 
 <p class="zh">在微软应用商店完成安装后启动 iFastDesk。<a href="{{ site.microsoft_store_url }}?hl=zh-CN&amp;gl=US" hreflang="zh-CN" target="_blank" rel="noopener">前往微软官网下载安装</a>。先确认工作台能够正常显示，再设置常用文件夹。默认触发位置为屏幕左下角，后续可在主菜单中调整。</p>
