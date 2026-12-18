@@ -33,8 +33,8 @@ toc: true
 
 ### 4. 查看认证结果 <span class="en">Check the result</span>
 
-<p class="zh">认证通过后，「目前版本」显示 Pro 专业正式版授权。若提示无效，请检查是否粘贴了完整的验证码。仍无法激活时，可联系 <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>。</p>
-<p class="en">When verification succeeds, the current edition shows a Pro license. If the code fails, check that you pasted it in full. For help, email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+<p class="zh">认证通过后，「目前版本」显示 Pro 专业正式版授权。若提示无效，请检查是否粘贴了完整的验证码。仍无法激活时，可联系 <a href="mailto:{{ site.contact_email }}" target="_blank" rel="noopener">{{ site.contact_email }}</a>。</p>
+<p class="en">When verification succeeds, the current edition shows a Pro license. If the code fails, check that you pasted it in full. For help, email <a href="mailto:{{ site.contact_email }}" target="_blank" rel="noopener">{{ site.contact_email }}</a>.</p>
 
 ## 常见问题 <span class="en">FAQ</span>
 

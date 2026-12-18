@@ -24,7 +24,7 @@ wide: true
       <li><span>全套编辑与办公效率<span class="pricing-en" lang="en">Full suite of editing and productivity tools</span></span></li>
       <li><span>5 个卡片面板上限<span class="pricing-en" lang="en">Up to 5 card panels</span></span></li>
     </ul>
-    <span class="btn-current">当前版本 <span class="pricing-en" lang="en">Current edition</span></span>
+    <span class="btn-current">免费 <span class="pricing-en" lang="en">Free</span></span>
   </div>
 
   <div class="pricing-card">

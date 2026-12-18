@@ -8,7 +8,7 @@ permalink: /daohang/
 <section class="directory-screen" id="start" aria-labelledby="start-title">
 <h1 id="start-title">上网入口</h1>
 <p class="directory-intro">搜索网页，或直接打开常用站点。</p>
-<form class="directory-web-search" action="https://www.baidu.com/s" method="get" role="search" aria-label="百度网页搜索">
+<form class="directory-web-search" action="https://www.baidu.com/s" method="get" target="_blank" rel="noopener" role="search" aria-label="百度网页搜索">
   <label for="web-query">网页搜索</label>
   <div><input id="web-query" name="wd" required type="search" placeholder="输入要搜索的内容"><button type="submit">百度搜索</button></div>
 </form>

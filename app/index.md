@@ -134,3 +134,5 @@ product: true
   <a class="primary" href="{{ '/app/guide/' | relative_url }}">跟着实机演示开始 →</a>
 </div>
 </section>
+
+{% include store-download.html %}

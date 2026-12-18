@@ -199,3 +199,5 @@ description: iFastDesk 小讯桌面站用户指南。从微软应用商店安装
 
 <p class="zh">返回 <a href="{{ '/app/' | relative_url }}">产品介绍</a> 查看功能亮点。</p>
 <p class="en">See the <a href="{{ '/app/' | relative_url }}">product overview</a> for the feature highlights.</p>
+
+{% include store-download.html %}
